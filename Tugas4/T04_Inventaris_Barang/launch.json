@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Tugas 04 Inventaris",
+            "request": "launch",
+            "mainClass": "p03.Main",
+            "classPaths": [
+                "bin",
+                "lib/*.jar"
+            ]
+        }
+    ]
+}
